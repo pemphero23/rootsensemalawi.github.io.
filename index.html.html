@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ROOTSENSE MALAWI is a youth-led indigenous tree restoration initiative in Lilongwe, focused on growing trees and monitoring their survival.">
+<meta name="theme-color" content="#173f2b">
+<title>ROOTSENSE MALAWI | Growing trees. Tracking survival.</title>
+<style>
+:root{--forest:#173f2b;--forest2:#24563a;--leaf:#6f9f55;--lime:#c8df9b;--cream:#f6f7ef;--ink:#17251c;--muted:#647268;--white:#fff;--line:#e2e8df;--gold:#e7b85c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);line-height:1.6;background:#fff}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.04em;color:var(--forest)}.brandmark{width:42px;height:42px;border-radius:14px;background:var(--forest);display:grid;place-items:center;color:#d9edb5;font-size:23px}.brand small{display:block;font-size:10px;letter-spacing:.16em;color:var(--muted);font-weight:700;margin-top:-4px}.links{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700;color:#425449}.links a:hover{color:var(--leaf)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 19px;font-size:13px;font-weight:800;background:var(--forest);color:#fff;border:1px solid var(--forest);transition:.2s}.nav-cta:hover,.btn:hover{background:var(--forest2);transform:translateY(-1px)}.menu{display:none;background:none;border:0;font-size:25px;color:var(--forest)}
+.hero{background:var(--forest);color:white;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(220,240,195,.14);border-radius:50%;right:-170px;top:-210px;box-shadow:0 0 0 50px rgba(220,240,195,.035),0 0 0 100px rgba(220,240,195,.025)}.hero-grid{min-height:610px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px;padding-top:55px;padding-bottom:65px;position:relative;z-index:1}.eyebrow{display:inline-flex;gap:8px;align-items:center;text-transform:uppercase;letter-spacing:.15em;font-size:10px;font-weight:850;color:var(--lime)}.dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}h1{font-size:clamp(43px,5.5vw,70px);line-height:1.02;letter-spacing:-.055em;margin:20px 0 22px;max-width:650px}.hero p{font-size:17px;color:#dce8dd;max-width:550px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn.light{background:var(--lime);border-color:var(--lime);color:var(--forest)}.btn.outline{background:transparent;border-color:rgba(255,255,255,.5);color:white}.hero-note{font-size:11px!important;color:#b8cabb!important;margin-top:18px}.hero-photo{height:435px;border-radius:26px;overflow:hidden;position:relative;box-shadow:0 25px 70px rgba(0,0,0,.24)}.hero-photo img{width:100%;height:100%;object-fit:cover}.photo-label{position:absolute;bottom:18px;left:18px;right:18px;background:rgba(20,48,32,.86);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);border-radius:15px;padding:15px 17px}.photo-label strong{display:block;font-size:14px}.photo-label span{font-size:11px;color:#d2e1d1}
+.section{padding:88px 0}.section.soft{background:var(--cream)}.section.dark{background:#102d1e;color:white}.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--leaf);font-weight:850}.section h2{font-size:clamp(30px,4vw,45px);line-height:1.1;letter-spacing:-.04em;margin:12px 0 18px;color:var(--forest)}.section.dark h2{color:white}.intro{max-width:690px;color:var(--muted);font-size:16px}.section.dark .intro{color:#c9d7cb}.two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.image-card{height:390px;border-radius:22px;overflow:hidden}.image-card img{width:100%;height:100%;object-fit:cover}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}.stat{background:#fff;border:1px solid var(--line);padding:18px;border-radius:16px}.stat b{display:block;color:var(--forest);font-size:27px;line-height:1.2}.stat span{font-size:11px;color:var(--muted);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}.card{background:white;border:1px solid var(--line);border-radius:19px;overflow:hidden}.card img{width:100%;height:190px;object-fit:cover;display:block}.card-body{padding:22px}.number{font-size:11px;color:var(--leaf);font-weight:900;letter-spacing:.12em}.card h3{color:var(--forest);margin:8px 0;font-size:19px}.card p{font-size:13px;color:var(--muted);margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:35px}.step{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.055);padding:21px;border-radius:17px}.step .num{font-size:11px;color:var(--lime);font-weight:900}.step h3{font-size:16px;margin:10px 0 7px}.step p{font-size:12px;color:#c7d5c9;margin:0}
+.impact{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:35px}.impact-item{background:white;border:1px solid var(--line);border-radius:17px;padding:22px}.impact-item b{font-size:32px;color:var(--forest);display:block;letter-spacing:-.04em}.impact-item span{font-size:12px;color:var(--muted);font-weight:700}
+.callout{background:var(--lime);border-radius:24px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:30px}.callout h2{margin:0;color:var(--forest);font-size:34px}.callout p{margin:10px 0 0;color:#405b40;max-width:620px;font-size:14px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px}.contact-box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px}.contact-box h3{color:var(--forest);margin-top:0}.contact-box p{font-size:13px;color:var(--muted)}.contact-line{padding:12px 0;border-top:1px solid var(--line);font-size:13px}.contact-line b{display:block;color:var(--forest);font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+footer{background:#0c2418;color:#d8e5d9;padding:35px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-inner p{font-size:11px;color:#aebfb0;margin:4px 0}.disclaimer{font-size:10px;color:#aebfb0;max-width:600px;margin-top:18px}
+@media(max-width:850px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:20px 25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero-grid,.two,.contact-grid{grid-template-columns:1fr}.hero-grid{padding-top:55px}.hero-photo{height:340px}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.impact{grid-template-columns:1fr 1fr}.section{padding:65px 0}.callout{align-items:flex-start;flex-direction:column}}
+@media(max-width:540px){.wrap{width:min(100% - 30px,1160px)}.hero-grid{gap:30px}.hero-photo{height:280px}.cards,.steps{grid-template-columns:1fr}.statrow{grid-template-columns:1fr 1fr}.impact{grid-template-columns:1fr 1fr}.callout{padding:28px}.callout h2{font-size:28px}.footer-inner{align-items:flex-start;flex-direction:column}}
+
+.tracker{background:#f6f7ef;border:1px solid #e2e8df;border-radius:22px;padding:25px;margin-top:30px}
+.tracker-head{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.tracker-head h3{margin:0;color:#173f2b;font-size:22px}
+.demo-tag{font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;background:#fff1d5;color:#805719;padding:7px 10px;border-radius:999px}
+.tracker-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+.tracker-stat{background:#fff;border:1px solid #e2e8df;border-radius:14px;padding:15px}
+.tracker-stat b{display:block;font-size:25px;color:#173f2b}.tracker-stat span{font-size:11px;color:#647268;font-weight:700}
+.tracker-form{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+.tracker-form label{font-size:11px;font-weight:800;color:#405449;display:block}
+.tracker-form input,.tracker-form select{width:100%;margin-top:6px;border:1px solid #d6dfd4;border-radius:10px;padding:11px;background:#fff;font:inherit;font-size:13px;color:#17251c}
+.tracker-form .full{grid-column:1/-1}
+.tracker-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.tracker-btn{border:0;border-radius:999px;background:#173f2b;color:white;padding:11px 17px;font-weight:800;font-size:12px;cursor:pointer}
+.tracker-btn.secondary{background:#fff;color:#173f2b;border:1px solid #cbd8ca}
+.table-wrap{overflow-x:auto;margin-top:22px}
+.tree-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:12px}
+.tree-table th,.tree-table td{text-align:left;padding:12px;border-bottom:1px solid #edf0ea;white-space:nowrap}
+.tree-table th{background:#eaf0e5;color:#38533d;font-size:10px;text-transform:uppercase;letter-spacing:.06em}
+.status-alive{color:#267443;font-weight:850}.status-dead{color:#a34436;font-weight:850}
+.tracker-note{font-size:11px;color:#69776d;margin:12px 0 0}
+@media(max-width:650px){.tracker-stats{grid-template-columns:1fr 1fr}.tracker-form{grid-template-columns:1fr}.tracker-form .full{grid-column:auto}}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home"><span class="brandmark">🌱</span><span>ROOTSENSE MALAWI<small>GROW • TRACK • RESTORE</small></span></a>
+  <nav class="links" id="navlinks"><a href="#about">About</a><a href="#innovation">Our innovation</a><a href="#approach">How it works</a><a href="#impact">Our targets</a><a href="#tree-tracker">Tree tracker</a><a href="#contact">Get involved</a></nav>
+  <a class="nav-cta" href="#contact">Partner with us</a>
+  <button class="menu" aria-label="Open navigation" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+ </div>
+</header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+ <div><span class="eyebrow"><i class="dot"></i> YOUTH-LED CLIMATE ACTION · LILONGWE, MALAWI</span>
+  <h1>Growing trees.<br>Tracking survival.<br><span style="color:#c8df9b">Restoring our future.</span></h1>
+  <p>ROOTSENSE MALAWI is an independent youth-led initiative working to restore green spaces through indigenous tree growing and practical tree-survival monitoring.</p>
+  <div class="hero-actions"><a class="btn light" href="#innovation">Discover our innovation</a><a class="btn outline" href="#contact">Get involved</a></div>
+  <p class="hero-note">A proposed six-month demonstration initiative in Lilongwe, Malawi.</p>
+ </div>
+ <div class="hero-photo"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=85" alt="Green woodland with trees"><div class="photo-label"><strong>Planting is only the beginning.</strong><span>We want to know which trees survive, grow and thrive.</span></div></div>
+</div></section>
+
+<section class="section" id="about"><div class="wrap two">
+ <div><span class="kicker">01 / About ROOTSENSE</span><h2>Restoration should be measured by the trees that live.</h2>
+ <p class="intro">Tree-planting efforts can lose impact when seedlings are not monitored and cared for after planting. ROOTSENSE MALAWI aims to close that gap by connecting indigenous tree nurseries, community restoration and simple survival records.</p>
+ <p class="intro">Our proposed pilot will work with young volunteers and local partners in Lilongwe to grow and plant indigenous seedlings, register each tree and follow its progress over time.</p>
+ <div class="statrow"><div class="stat"><b>300</b><span>Seedlings target</span></div><div class="stat"><b>15</b><span>Youth volunteer target</span></div><div class="stat"><b>6 mo.</b><span>Proposed pilot</span></div></div>
+ </div>
+ <div class="image-card"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1100&q=85" alt="Young green plants growing in soil"></div>
+</div></section>
+
+<section class="section soft" id="innovation"><div class="wrap">
+ <span class="kicker">02 / The innovation</span><h2>A simple system for caring about what happens after planting.</h2>
+ <p class="intro">ROOTSENSE combines indigenous seedling production with a low-cost Tree Survival Tracking System. Each tree is identified and recorded so that follow-up care is guided by real observations.</p>
+ <div class="cards">
+  <article class="card"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80" alt="Seedlings and plants in a nursery"><div class="card-body"><span class="number">01 / GROW</span><h3>Indigenous tree nursery</h3><p>Propagate locally suitable indigenous species and care for seedlings before they are planted at an agreed restoration site.</p></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=900&q=80" alt="Small tree growing in natural surroundings"><div class="card-body"><span class="number">02 / IDENTIFY</span><h3>Tag and register</h3><p>Give each planted tree a unique ID and record its species, planting date and location using a simple register and GPS-enabled phone.</p></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=900&q=80" alt="Green leaves being monitored"><div class="card-body"><span class="number">03 / MONITOR</span><h3>Track survival and care</h3><p>Conduct regular checks, record whether trees are alive and healthy, and identify where watering or other care is needed.</p></div></article>
+ </div>
+</div></section>
+
+<section class="section dark" id="approach"><div class="wrap">
+ <span class="kicker">03 / How it works</span><h2>A practical cycle of growing, planting and learning.</h2>
+ <p class="intro">The proposed six-month pilot will use a repeatable process that can be improved as monitoring data is collected.</p>
+ <div class="steps">
+  <div class="step"><span class="num">STEP 01</span><h3>Prepare the nursery</h3><p>Source suitable indigenous seeds, prepare growing media and establish a small demonstration nursery.</p></div>
+  <div class="step"><span class="num">STEP 02</span><h3>Plant with care</h3><p>Work with the site custodian and volunteers to plant seedlings at an agreed restoration location.</p></div>
+  <div class="step"><span class="num">STEP 03</span><h3>Record each tree</h3><p>Attach an ID tag and record species, date and GPS location in a simple digital register.</p></div>
+  <div class="step"><span class="num">STEP 04</span><h3>Check and improve</h3><p>Monitor survival, note stress and arrange follow-up care to help more trees establish.</p></div>
+ </div>
+</div></section>
+
+<section class="section" id="impact"><div class="wrap">
+ <span class="kicker">04 / Proposed pilot targets</span><h2>Clear targets. Transparent progress.</h2>
+ <p class="intro">These are proposed targets for the six-month pilot, not completed results. We will update this section as verified activities and monitoring data become available.</p>
+ <div class="impact">
+  <div class="impact-item"><b>300</b><span>Indigenous seedlings produced and planted</span></div>
+  <div class="impact-item"><b>15</b><span>Youth volunteers engaged</span></div>
+  <div class="impact-item"><b>70%</b><span>Target survival at final assessment</span></div>
+  <div class="impact-item"><b>1</b><span>Digital tree-survival register</span></div>
+ </div>
+ <div style="margin-top:25px;padding:18px 20px;border-left:4px solid var(--leaf);background:var(--cream);border-radius:0 12px 12px 0;color:#526357;font-size:13px"><strong style="color:var(--forest)">How we will measure:</strong> monthly checks of registered trees, recording alive/dead status and visible condition. The final survival rate will be calculated from the number of living trees divided by the number planted and registered.</div>
+</div></section>
+
+
+<section class="section" id="tree-tracker"><div class="wrap">
+ <span class="kicker">04 / Tree Survival Tracking System</span>
+ <h2>Give every tree an identity. Follow its journey.</h2>
+ <p class="intro">The ROOTSENSE tracker is designed to record a unique tree ID, species, GPS coordinates and survival status. The sample entries below are demonstrations only; replace them with verified field records during implementation.</p>
+ <div class="tracker">
+  <div class="tracker-head"><h3>Tree monitoring dashboard</h3><span class="demo-tag">Demonstration data</span></div>
+  <div class="tracker-stats">
+   <div class="tracker-stat"><b id="totalTrees">3</b><span>Trees registered</span></div>
+   <div class="tracker-stat"><b id="aliveTrees">2</b><span>Alive</span></div>
+   <div class="tracker-stat"><b id="deadTrees">1</b><span>Dead</span></div>
+   <div class="tracker-stat"><b id="survivalRate">66.7%</b><span>Survival rate</span></div>
+  </div>
+  <h3 style="font-size:16px;color:#173f2b;margin:24px 0 5px">Register a tree</h3>
+  <form id="treeForm">
+   <div class="tracker-form">
+    <label>Tree ID<input id="treeId" required placeholder="e.g. RSM-LIL-0004"></label>
+    <label>Tree species<input id="species" required placeholder="e.g. African mahogany"></label>
+    <label>GPS latitude<input id="latitude" type="number" step="any" placeholder="-13.9626"></label>
+    <label>GPS longitude<input id="longitude" type="number" step="any" placeholder="33.7741"></label>
+    <label>Planting date<input id="plantDate" type="date" required></label>
+    <label>Survival status<select id="treeStatus"><option value="Alive">Alive</option><option value="Dead">Dead</option></select></label>
+   </div>
+   <div class="tracker-actions">
+    <button class="tracker-btn" type="submit">Add tree record</button>
+    <button class="tracker-btn secondary" type="button" id="gpsButton">Use device GPS location</button>
+   </div>
+  </form>
+  <p class="tracker-note" id="gpsMessage">GPS access requires your permission and may require the website to be hosted over HTTPS. You can also enter coordinates manually.</p>
+  <div class="table-wrap">
+   <table class="tree-table"><thead><tr><th>Tree ID</th><th>Species</th><th>GPS coordinates</th><th>Planted</th><th>Status</th></tr></thead>
+    <tbody id="treeRows">
+     <tr><td>RSM-DEMO-001</td><td>Indigenous species A</td><td>-13.9626, 33.7741</td><td>Demo record</td><td class="status-alive">Alive</td></tr>
+     <tr><td>RSM-DEMO-002</td><td>Indigenous species B</td><td>-13.9700, 33.7800</td><td>Demo record</td><td class="status-alive">Alive</td></tr>
+     <tr><td>RSM-DEMO-003</td><td>Indigenous species C</td><td>-13.9550, 33.7600</td><td>Demo record</td><td class="status-dead">Dead</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="tracker-note">Demonstration only: records added here remain in this browser session and are not uploaded to a central database. The sample GPS coordinates and tree records are fictional and must not be reported as real project results.</p>
+ </div>
+</div></section>
+
+<section class="section soft"><div class="wrap">
+ <div class="callout"><div><span class="kicker">Be part of the change</span><h2>Help us grow a greener Lilongwe.</h2><p>We welcome collaboration with communities, schools, environmental organisations, technical partners and young people who want to support indigenous tree restoration.</p></div><a class="btn" href="#contact">Connect with ROOTSENSE</a></div>
+</div></section>
+
+<section class="section" id="contact"><div class="wrap contact-grid">
+ <div><span class="kicker">05 / Get involved</span><h2>Let's restore, monitor and learn together.</h2><p class="intro">ROOTSENSE MALAWI is being developed as an independent initiative based in Lilongwe. We are interested in partnerships that can support indigenous seed sourcing, nursery development, restoration-site access and tree-survival monitoring.</p></div>
+ <div class="contact-box"><h3>Connect with ROOTSENSE MALAWI</h3><p>For partnership, volunteering or technical collaboration enquiries, contact the initiative.</p>
+  <div class="contact-line"><b>Location</b>Lilongwe, Malawi</div>
+  <div class="contact-line"><b>Initiative</b>ROOTSENSE MALAWI</div>
+  <div class="contact-line"><b>Email</b><a href="mailto:benardpemphero1@gmail.com">benardpemphero1@gmail.com</a></div>
+  <div class="contact-line"><b>Phone / WhatsApp</b><a href="tel:+265985602247">+265 985 602 247</a></div>
+  <div class="contact-line"><b>Social media</b><span style="color:#7a887d">Add verified project pages when available</span></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="footer-inner"><a class="brand" href="#home" style="color:#fff"><span class="brandmark" style="background:#2d6240">🌱</span><span>ROOTSENSE MALAWI<small style="color:#b7c9b8">GROW • TRACK • RESTORE</small></span></a><p>© <span id="year"></span> ROOTSENSE MALAWI. All rights reserved.</p></div><p class="disclaimer">Photography is illustrative and does not represent completed ROOTSENSE activities. All project figures are proposed pilot targets. Site access, partnerships, implementation and results will be updated as they are confirmed.</p></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();
+
+const demoTrees=[
+ {id:"RSM-DEMO-001",species:"Indigenous species A",gps:"-13.9626, 33.7741",date:"Demo record",status:"Alive"},
+ {id:"RSM-DEMO-002",species:"Indigenous species B",gps:"-13.9700, 33.7800",date:"Demo record",status:"Alive"},
+ {id:"RSM-DEMO-003",species:"Indigenous species C",gps:"-13.9550, 33.7600",date:"Demo record",status:"Dead"}
+];
+function renderTrees(){
+ const alive=demoTrees.filter(t=>t.status==="Alive").length, dead=demoTrees.length-alive;
+ document.getElementById('totalTrees').textContent=demoTrees.length;
+ document.getElementById('aliveTrees').textContent=alive;
+ document.getElementById('deadTrees').textContent=dead;
+ document.getElementById('survivalRate').textContent=(demoTrees.length?(alive/demoTrees.length*100):0).toFixed(1)+'%';
+ document.getElementById('treeRows').innerHTML=demoTrees.map(t=>`<tr><td>${escapeHtml(t.id)}</td><td>${escapeHtml(t.species)}</td><td>${escapeHtml(t.gps||'Not recorded')}</td><td>${escapeHtml(t.date)}</td><td class="${t.status==='Alive'?'status-alive':'status-dead'}">${t.status}</td></tr>`).join('');
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+document.getElementById('treeForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const id=document.getElementById('treeId').value.trim();
+ if(demoTrees.some(t=>t.id.toLowerCase()===id.toLowerCase())){alert('That Tree ID is already registered. Please use a unique ID.');return;}
+ const lat=document.getElementById('latitude').value, lon=document.getElementById('longitude').value;
+ const gps=(lat!==''&&lon!=='')?`${lat}, ${lon}`:'';
+ demoTrees.push({id,species:document.getElementById('species').value.trim(),gps,date:document.getElementById('plantDate').value,status:document.getElementById('treeStatus').value});
+ renderTrees();e.target.reset();
+});
+document.getElementById('gpsButton').addEventListener('click',()=>{
+ const msg=document.getElementById('gpsMessage');
+ if(!navigator.geolocation){msg.textContent='This browser does not support GPS location. Enter coordinates manually.';return;}
+ msg.textContent='Requesting permission to access your device location…';
+ navigator.geolocation.getCurrentPosition(pos=>{
+  document.getElementById('latitude').value=pos.coords.latitude.toFixed(6);
+  document.getElementById('longitude').value=pos.coords.longitude.toFixed(6);
+  msg.textContent='GPS coordinates added to the form. Submit the tree record to save them in this demonstration.';
+ },err=>{msg.textContent='Could not obtain GPS location. Check browser permission and HTTPS, or enter coordinates manually.';},{enableHighAccuracy:true,timeout:12000});
+});
+
+renderTrees();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));</script>
+</body></html>
